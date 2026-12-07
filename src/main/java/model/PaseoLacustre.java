@@ -14,6 +14,7 @@ public class PaseoLacustre extends ServicioTuristico {
         this.tipoEmbarcacion = tipoEmbarcacion;}
 
     @Override
-    public String toString() {
-        return super.toString() + ", Tipo de embarcación: " + tipoEmbarcacion;}
+    public String mostrarInformacion() {
+        return super.mostrarInformacion() + ", Tipo de embarcación: " + tipoEmbarcacion;
+    }
 }

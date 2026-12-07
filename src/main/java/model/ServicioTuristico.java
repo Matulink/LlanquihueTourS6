@@ -20,7 +20,12 @@ public class ServicioTuristico {
     public void setDuracionHoras(int duracionHoras) {
         this.duracionHoras = duracionHoras;}
 
+    public String mostrarInformacion() {
+        return "Nombre: " + nombre + ", Duración: " + duracionHoras + " horas";
+    }
+
     @Override
     public String toString() {
-        return "Nombre: " + nombre + ", Duración: " + duracionHoras + " horas";}
+        return mostrarInformacion();
+    }
 }
